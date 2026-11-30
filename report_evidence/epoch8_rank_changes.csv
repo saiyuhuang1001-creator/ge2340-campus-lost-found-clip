@@ -1,0 +1,95 @@
+gallery,query_id,category,query,target_image,base_rank,lora_epoch_8_rank,positions_gained,base_first_image,lora_epoch_8_first_image
+full,1,Earbuds,round white earbuds case with Cinnamoroll graphic,earbuds1_3.jpg,1,1,0,earbuds1_3.jpg,earbuds1_3.jpg
+full,2,Earbuds,AirPods in a clear case with blue and red Chinese words,earbuds7_1.jpg,5,2,3,earbuds1_3.jpg,earbuds1_3.jpg
+full,3,Earbuds,round red earbuds case with cartoon girl graphic,earbuds9_2.jpg,1,1,0,earbuds9_2.jpg,earbuds9_2.jpg
+full,4,Earbuds,black samsung wireless earbuds,earbuds11_1.jpg,1,1,0,earbuds11_1.jpg,earbuds11_1.jpg
+full,5,Earbuds,black sony earbuds,earbuds13_1.jpg,1,1,0,earbuds13_1.jpg,earbuds13_1.jpg
+full,6,Earbuds,plain white glossy Apple AirPods wireless charging case,earbuds14_1.jpg,1,1,0,earbuds14_1.jpg,earbuds14_1.jpg
+full,7,Water Bottle,tall silver brushed metallic water bottle with black screw lid loop and three stacked green circular logos,W41.jpg,1,1,0,W41.jpg,W41.jpg
+full,8,Water Bottle,tall dark matte brown THERMOS water bottle with dark gray flip-top lid and lime-green locking latch,W51.jpg,1,1,0,W51.jpg,W51.jpg
+full,9,Water Bottle,plain brown cylindrical water bottle,W52.jpg,4,1,3,W54.jpg,W52.jpg
+full,10,Water Bottle,red water bottle with an orange Adidas logo,W53.jpg,1,1,0,W53.jpg,W53.jpg
+full,11,Water Bottle,black water bottle with a yellow cap and Zverest logo,W54.jpg,1,1,0,W54.jpg,W54.jpg
+full,12,Water Bottle,red water bottle with a spotted pattern,W55.jpg,1,2,-1,W55.jpg,W53.jpg
+full,13,Power Bank,black Kamal rectangular portable charger featuring two short fixed cables at the top,P44.jpg,16,14,2,sleeve_050.jpg,sleeve_050.jpg
+full,14,Power Bank,compact black INIU power bank with FAST CHARGE text short braided USB-C cable and loop strap,P45.jpg,1,1,0,P45.jpg,P45.jpg
+full,15,Power Bank,very small glossy black Anker rectangular power bank with PD text and thin black wrist strap,P46.jpg,8,5,3,P45.jpg,P45.jpg
+full,16,Power Bank,dark charcoal gray rectangular power bank with short black USB-C cable and black wrist strap,P47.jpg,4,6,-2,sleeve_050.jpg,P45.jpg
+full,17,Power Bank,black ROMOSS rectangular power bank with visible surface scratches and dark stain,P48.jpg,4,1,3,P45.jpg,P48.jpg
+full,18,Power Bank,slim black rectangular power bank with short white charging cable attached,P49.jpg,6,3,3,sleeve_050.jpg,sleeve_050.jpg
+full,19,Power Bank,compact gray rectangular power bank with bright yellow end caps and short white gray cables,P50.jpg,3,1,2,sleeve_050.jpg,P50.jpg
+full,20,Keys,a bunch of silver keys with a white and purple keyring,key5_1.jpg,1,1,0,key5_1.jpg,key5_1.jpg
+full,21,Keys,a bunch of silver keys with a popcorn charm keyring,key7_1.jpg,2,1,1,key5_1.jpg,key7_1.jpg
+full,22,Keys,two metal keys including one silver key and one black key,key10_1.jpg,2,1,1,key12_1.jpg,key10_1.jpg
+full,23,Keys,a bunch of silver keys with a brown keyring,key12_1.jpg,2,4,-2,key13_3.jpg,key13_3.jpg
+full,24,Keys,a bunch of silver keys with a colorful wooden keyring,key13_3.jpg,1,1,0,key13_3.jpg,key13_3.jpg
+full,25,Laptop Sleeve,A red laptop sleeve with fine vertical corduroy ridges,sleeve_044.jpg,1,1,0,sleeve_044.jpg,sleeve_044.jpg
+full,26,Laptop Sleeve,A grey fabric laptop sleeve with white curling patterns small character designs and a red foof label along the lower edge,sleeve_046.jpg,1,1,0,sleeve_046.jpg,sleeve_046.jpg
+full,27,Laptop Sleeve,A plain burgundy laptop sleeve with a tall rectangular shape and fine vertical ridges,sleeve_047.jpg,7,1,6,wallet42.jpg,sleeve_047.jpg
+full,28,Laptop Sleeve,A blue-grey fabric laptop sleeve with a colourful striped apple patch on the front and a dark patterned lining,sleeve_048.jpg,1,1,0,sleeve_048.jpg,sleeve_048.jpg
+full,29,Laptop Sleeve,A black zipped laptop sleeve with pale inner piping and a white circular logo inside,sleeve_049.jpg,10,2,8,sleeve_050.jpg,sleeve_050.jpg
+full,30,Laptop Sleeve,A black zipped laptop sleeve with thick black inner edging that opens into two halves,sleeve_050.jpg,2,1,1,wallet42.jpg,sleeve_050.jpg
+full,31,Umbrella,A blue checked folding umbrella with intersecting orange and pale lines a short silver-coloured handle and a checked strap,umbrella_005.jpg,1,1,0,umbrella_005.jpg,umbrella_005.jpg
+full,32,Umbrella,A burgundy umbrella with pale grey stripes on the fabric and a straight black handle with a silver-coloured oval button,umbrella_020.jpg,2,1,1,umbrella_059.jpg,umbrella_020.jpg
+full,33,Umbrella,A cream folding umbrella with burgundy yellow and blue floral patterns and a dark short handle,umbrella_032.jpg,1,1,0,umbrella_032.jpg,umbrella_032.jpg
+full,34,Umbrella,A dark blue folding umbrella with a pale animal silhouette on the fabric a short black handle and a wrist strap,umbrella_043.jpg,10,1,9,umbrella_059.jpg,umbrella_043.jpg
+full,35,Umbrella,black and purple folding umbrella with a matching purple handle,umbrella_059.jpg,1,1,0,umbrella_059.jpg,umbrella_059.jpg
+full,36,Wallet,A dark green leather card holder with an envelope flap gold-tone buckle clasp and green stitching,wallet41.jpg,2,1,1,wallet46.jpg,wallet41.jpg
+full,37,Wallet,A color-blocked pebbled leather zip wristlet in white black and tan with gold hardware and strap,wallet42.jpg,1,1,0,wallet42.jpg,wallet42.jpg
+full,38,Wallet,A two-tone black and brown distressed leather bifold wallet with warm contrast stitching,wallet43.jpg,1,1,0,wallet43.jpg,wallet43.jpg
+full,39,Wallet,A smooth brown leather bifold wallet with a silver metal money clip and layered card slots,wallet44.jpg,3,1,2,wallet43.jpg,wallet44.jpg
+full,40,Wallet,A cream-white leather trifold wallet with multiple compartments and matching stitching,wallet45.jpg,1,1,0,wallet45.jpg,wallet45.jpg
+full,41,Wallet,A distressed dark brown leather bifold wallet with a side snap strap and brass button,wallet46.jpg,1,1,0,wallet46.jpg,wallet46.jpg
+full,42,Wallet,A royal blue leather bifold wallet with tan contrast stitching and dark inner card section,wallet47.jpg,1,1,0,wallet47.jpg,wallet47.jpg
+full,43,Jacket,Cropped brown suede bomber jacket with centre zipper and side slit pockets,jacket_9_1.jpg,1,1,0,jacket_9_1.jpg,jacket_9_1.jpg
+full,44,Jacket,Olive green field jacket with brown contrast collar pocket panels and plaid lining,jacket_10_1.jpg,1,1,0,jacket_10_1.jpg,jacket_10_1.jpg
+full,45,Jacket,ivory and black jacket with a cartoon girl graphic on the back,jacket_11.jpg,1,1,0,jacket_11.jpg,jacket_11.jpg
+full,46,Jacket,grey zip-up hoodie jacket with 1993studio brand tag,jacket_12.jpg,1,1,0,jacket_12.jpg,jacket_12.jpg
+full,47,Jacket,black windbreaker jacket with white YOASOBI text on the left chest,jacket_13.jpg,1,1,0,jacket_13.jpg,jacket_13.jpg
+same category,1,Earbuds,round white earbuds case with Cinnamoroll graphic,earbuds1_3.jpg,1,1,0,earbuds1_3.jpg,earbuds1_3.jpg
+same category,2,Earbuds,AirPods in a clear case with blue and red Chinese words,earbuds7_1.jpg,5,2,3,earbuds1_3.jpg,earbuds1_3.jpg
+same category,3,Earbuds,round red earbuds case with cartoon girl graphic,earbuds9_2.jpg,1,1,0,earbuds9_2.jpg,earbuds9_2.jpg
+same category,4,Earbuds,black samsung wireless earbuds,earbuds11_1.jpg,1,1,0,earbuds11_1.jpg,earbuds11_1.jpg
+same category,5,Earbuds,black sony earbuds,earbuds13_1.jpg,1,1,0,earbuds13_1.jpg,earbuds13_1.jpg
+same category,6,Earbuds,plain white glossy Apple AirPods wireless charging case,earbuds14_1.jpg,1,1,0,earbuds14_1.jpg,earbuds14_1.jpg
+same category,7,Water Bottle,tall silver brushed metallic water bottle with black screw lid loop and three stacked green circular logos,W41.jpg,1,1,0,W41.jpg,W41.jpg
+same category,8,Water Bottle,tall dark matte brown THERMOS water bottle with dark gray flip-top lid and lime-green locking latch,W51.jpg,1,1,0,W51.jpg,W51.jpg
+same category,9,Water Bottle,plain brown cylindrical water bottle,W52.jpg,4,1,3,W54.jpg,W52.jpg
+same category,10,Water Bottle,red water bottle with an orange Adidas logo,W53.jpg,1,1,0,W53.jpg,W53.jpg
+same category,11,Water Bottle,black water bottle with a yellow cap and Zverest logo,W54.jpg,1,1,0,W54.jpg,W54.jpg
+same category,12,Water Bottle,red water bottle with a spotted pattern,W55.jpg,1,2,-1,W55.jpg,W53.jpg
+same category,13,Power Bank,black Kamal rectangular portable charger featuring two short fixed cables at the top,P44.jpg,6,7,-1,P45.jpg,P50.jpg
+same category,14,Power Bank,compact black INIU power bank with FAST CHARGE text short braided USB-C cable and loop strap,P45.jpg,1,1,0,P45.jpg,P45.jpg
+same category,15,Power Bank,very small glossy black Anker rectangular power bank with PD text and thin black wrist strap,P46.jpg,5,4,1,P45.jpg,P45.jpg
+same category,16,Power Bank,dark charcoal gray rectangular power bank with short black USB-C cable and black wrist strap,P47.jpg,3,4,-1,P45.jpg,P45.jpg
+same category,17,Power Bank,black ROMOSS rectangular power bank with visible surface scratches and dark stain,P48.jpg,3,1,2,P45.jpg,P48.jpg
+same category,18,Power Bank,slim black rectangular power bank with short white charging cable attached,P49.jpg,4,1,3,P45.jpg,P49.jpg
+same category,19,Power Bank,compact gray rectangular power bank with bright yellow end caps and short white gray cables,P50.jpg,2,1,1,P45.jpg,P50.jpg
+same category,20,Keys,a bunch of silver keys with a white and purple keyring,key5_1.jpg,1,1,0,key5_1.jpg,key5_1.jpg
+same category,21,Keys,a bunch of silver keys with a popcorn charm keyring,key7_1.jpg,2,1,1,key5_1.jpg,key7_1.jpg
+same category,22,Keys,two metal keys including one silver key and one black key,key10_1.jpg,2,1,1,key12_1.jpg,key10_1.jpg
+same category,23,Keys,a bunch of silver keys with a brown keyring,key12_1.jpg,2,4,-2,key13_3.jpg,key13_3.jpg
+same category,24,Keys,a bunch of silver keys with a colorful wooden keyring,key13_3.jpg,1,1,0,key13_3.jpg,key13_3.jpg
+same category,25,Laptop Sleeve,A red laptop sleeve with fine vertical corduroy ridges,sleeve_044.jpg,1,1,0,sleeve_044.jpg,sleeve_044.jpg
+same category,26,Laptop Sleeve,A grey fabric laptop sleeve with white curling patterns small character designs and a red foof label along the lower edge,sleeve_046.jpg,1,1,0,sleeve_046.jpg,sleeve_046.jpg
+same category,27,Laptop Sleeve,A plain burgundy laptop sleeve with a tall rectangular shape and fine vertical ridges,sleeve_047.jpg,3,1,2,sleeve_050.jpg,sleeve_047.jpg
+same category,28,Laptop Sleeve,A blue-grey fabric laptop sleeve with a colourful striped apple patch on the front and a dark patterned lining,sleeve_048.jpg,1,1,0,sleeve_048.jpg,sleeve_048.jpg
+same category,29,Laptop Sleeve,A black zipped laptop sleeve with pale inner piping and a white circular logo inside,sleeve_049.jpg,5,2,3,sleeve_050.jpg,sleeve_050.jpg
+same category,30,Laptop Sleeve,A black zipped laptop sleeve with thick black inner edging that opens into two halves,sleeve_050.jpg,1,1,0,sleeve_050.jpg,sleeve_050.jpg
+same category,31,Umbrella,A blue checked folding umbrella with intersecting orange and pale lines a short silver-coloured handle and a checked strap,umbrella_005.jpg,1,1,0,umbrella_005.jpg,umbrella_005.jpg
+same category,32,Umbrella,A burgundy umbrella with pale grey stripes on the fabric and a straight black handle with a silver-coloured oval button,umbrella_020.jpg,2,1,1,umbrella_059.jpg,umbrella_020.jpg
+same category,33,Umbrella,A cream folding umbrella with burgundy yellow and blue floral patterns and a dark short handle,umbrella_032.jpg,1,1,0,umbrella_032.jpg,umbrella_032.jpg
+same category,34,Umbrella,A dark blue folding umbrella with a pale animal silhouette on the fabric a short black handle and a wrist strap,umbrella_043.jpg,5,1,4,umbrella_059.jpg,umbrella_043.jpg
+same category,35,Umbrella,black and purple folding umbrella with a matching purple handle,umbrella_059.jpg,1,1,0,umbrella_059.jpg,umbrella_059.jpg
+same category,36,Wallet,A dark green leather card holder with an envelope flap gold-tone buckle clasp and green stitching,wallet41.jpg,2,1,1,wallet46.jpg,wallet41.jpg
+same category,37,Wallet,A color-blocked pebbled leather zip wristlet in white black and tan with gold hardware and strap,wallet42.jpg,1,1,0,wallet42.jpg,wallet42.jpg
+same category,38,Wallet,A two-tone black and brown distressed leather bifold wallet with warm contrast stitching,wallet43.jpg,1,1,0,wallet43.jpg,wallet43.jpg
+same category,39,Wallet,A smooth brown leather bifold wallet with a silver metal money clip and layered card slots,wallet44.jpg,3,1,2,wallet43.jpg,wallet44.jpg
+same category,40,Wallet,A cream-white leather trifold wallet with multiple compartments and matching stitching,wallet45.jpg,1,1,0,wallet45.jpg,wallet45.jpg
+same category,41,Wallet,A distressed dark brown leather bifold wallet with a side snap strap and brass button,wallet46.jpg,1,1,0,wallet46.jpg,wallet46.jpg
+same category,42,Wallet,A royal blue leather bifold wallet with tan contrast stitching and dark inner card section,wallet47.jpg,1,1,0,wallet47.jpg,wallet47.jpg
+same category,43,Jacket,Cropped brown suede bomber jacket with centre zipper and side slit pockets,jacket_9_1.jpg,1,1,0,jacket_9_1.jpg,jacket_9_1.jpg
+same category,44,Jacket,Olive green field jacket with brown contrast collar pocket panels and plaid lining,jacket_10_1.jpg,1,1,0,jacket_10_1.jpg,jacket_10_1.jpg
+same category,45,Jacket,ivory and black jacket with a cartoon girl graphic on the back,jacket_11.jpg,1,1,0,jacket_11.jpg,jacket_11.jpg
+same category,46,Jacket,grey zip-up hoodie jacket with 1993studio brand tag,jacket_12.jpg,1,1,0,jacket_12.jpg,jacket_12.jpg
+same category,47,Jacket,black windbreaker jacket with white YOASOBI text on the left chest,jacket_13.jpg,1,1,0,jacket_13.jpg,jacket_13.jpg

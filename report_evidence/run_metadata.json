@@ -1,0 +1,58 @@
+{
+  "base_model": "openai/clip-vit-base-patch32",
+  "revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+  "base_weights_sha256": "a63082132ba4f97a80bea76823f544493bffa8082296d62d71581a4feff1576f",
+  "adapter_sha256": {
+    "LoRA epoch 5": "0ee5d9187bda09781b6c1d71314cede0d24fbb877842e72684a57254cfd188f5",
+    "LoRA epoch 8": "71877131cd55b7f9c1a7cd283afe564026180019546ad32762609313f727636d",
+    "LoRA epoch 10": "51eba136f4325f086edab75a8b74fe809b8545b64476e71a93ebfa054cc7812b",
+    "LoRA epoch 12": "52775a7592eeff8d382143f6e1e20f86b8987283e3e7723c3052bf05a4b3a138",
+    "LoRA epoch 15": "9c75e3278055eee5ca0d9e0ffd959ee332a5ae454308443337a5a49bab00936a"
+  },
+  "source_sha256": {
+    "train_data.csv": "6a8293f46ec1a922c7c4d8a53d483a490086a1933c7019e3a30d9eecd459e2a8",
+    "test_data.csv": "972b0a495fa70d4ce60f92c2103ebaeb8d11feee4bcebbacb77f6c8cca267d9e",
+    "train_clip.py": "c9e3c0ef6a99540671d9073a7632e9a4818b13463563e46757fdb939b09688bf",
+    "evaluate_clip.py": "2cc54b169b8dd6ae126fc380b27bfd62c7bb8c1fa8a54e464cbdbcdba245a227",
+    "run3seeds.py": "b4245746d53fb0ad23afbca24a59c2dca7efa3bdc2e0b3b18fdadf443e3d0229"
+  },
+  "device": "cpu",
+  "python": "3.12.16",
+  "packages": {
+    "torch": "2.8.0",
+    "transformers": "4.57.6",
+    "peft": "0.17.1",
+    "accelerate": "1.16.0",
+    "huggingface-hub": "0.36.2",
+    "numpy": "2.0.2",
+    "Pillow": "11.3.0",
+    "matplotlib": "3.10.7"
+  },
+  "tie_break": "CSV order for exactly equal cosine similarities",
+  "selected_cases": {
+    "Improved": {
+      "gallery": "same category",
+      "query_id": 34,
+      "category": "Umbrella",
+      "query": "A dark blue folding umbrella with a pale animal silhouette on the fabric a short black handle and a wrist strap",
+      "target_image": "umbrella_043.jpg",
+      "base_rank": 5,
+      "lora_epoch_8_rank": 1,
+      "positions_gained": 4,
+      "base_first_image": "umbrella_059.jpg",
+      "lora_epoch_8_first_image": "umbrella_043.jpg"
+    },
+    "Worsened": {
+      "gallery": "same category",
+      "query_id": 23,
+      "category": "Keys",
+      "query": "a bunch of silver keys with a brown keyring",
+      "target_image": "key12_1.jpg",
+      "base_rank": 2,
+      "lora_epoch_8_rank": 4,
+      "positions_gained": -2,
+      "base_first_image": "key13_3.jpg",
+      "lora_epoch_8_first_image": "key13_3.jpg"
+    }
+  }
+}
