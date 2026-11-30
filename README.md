@@ -7,6 +7,7 @@ This project uses CLIP ViT-B/32 to rank photos of campus lost items from English
 - `train_clip.py` trains the LoRA adapters.
 - `evaluate_clip.py` evaluates zero-shot CLIP and the available adapters on the full test gallery.
 - `run3seeds.py` runs the separate three-seed experiment.
+- [Report evaluation script](report_materials/evaluate_report.py) generates the full-gallery and known-category rankings used in the report. It uses the group's original `phase2/` data and checkpoint folder and a local copy of the base CLIP model. The published rankings in `report_evidence/` can be inspected without downloading the photos or model weights.
 - [Dataset distribution](dataset_distribution.csv) gives the training and test counts by category.
 
 ## Report results and evidence
